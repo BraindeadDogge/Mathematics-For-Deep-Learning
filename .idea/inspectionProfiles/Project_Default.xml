@@ -1,0 +1,38 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="fastapi" />
+          <option value="uvicorn" />
+          <option value="SQLAlchemy" />
+          <option value="asyncpg" />
+          <option value="pydantic" />
+          <option value="python-dotenv" />
+          <option value="alembic" />
+          <option value="pydantic-settings" />
+          <option value="psycopg2-binary" />
+          <option value="requests" />
+          <option value="openai" />
+          <option value="pytest" />
+          <option value="langgraph" />
+          <option value="langchain-core" />
+          <option value="langchain-openai" />
+          <option value="langchain" />
+          <option value="tiktoken" />
+          <option value="sqlalchemy-utils" />
+          <option value="pypdf" />
+          <option value="python-multipart" />
+          <option value="loguru" />
+          <option value="pytest-asyncio" />
+          <option value="httpx" />
+          <option value="asgi-lifespan" />
+          <option value="greenlet" />
+          <option value="beautifulsoup4" />
+          <option value="numpy" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
