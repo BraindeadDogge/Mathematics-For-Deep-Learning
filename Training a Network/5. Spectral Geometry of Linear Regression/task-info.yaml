@@ -13,8 +13,5 @@ files:
     visible: true
     is_binary: true
     learner_created: false
-  - name: state.npz
-    visible: true
-    learner_created: true
-status: Unchecked
+status: Solved
 record: -1
